@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Sabor de Espana</string>
+    <string name="title_activity_main">Sabor de Espana</string>
+    <string name="package_name">com.espana.shop</string>
+    <string name="custom_url_scheme">com.espana.shop</string>
+</resources>

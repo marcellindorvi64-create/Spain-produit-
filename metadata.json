@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Sabor de España",
+  "description": "Authentic Spanish food marketplace offering direct home delivery for high-quality regional products and delicacies.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
